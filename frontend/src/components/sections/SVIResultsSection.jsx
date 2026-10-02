@@ -765,7 +765,7 @@ export default function SVIResultsSection({ researchData, onBridgeStateChange })
       <ChartCard
         title="SVI component scores — mean across 16,796 bridges"
         subtitle="Average score each parameter contributes before weighting"
-        note="* Higher score = higher vulnerability contribution. Final SVI is the weighted sum × YR multiplier."
+        note="Higher score = higher vulnerability contribution. Final SVI is the weighted sum × YR multiplier."
       >
         <ResponsiveContainer width="100%" height={300}>
           <BarChart
